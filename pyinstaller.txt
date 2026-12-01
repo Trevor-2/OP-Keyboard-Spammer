@@ -1,0 +1,1 @@
+py -m PyInstaller --noconsole --onedir --clean --add-data "keyboard.ico;." --version-file "version.txt" -n "OP Keyboard Spammer" -i "keyboard.ico" OP-Keyboard-Spammer.py
